@@ -21,7 +21,7 @@ android_logger = "0.15.1"
 # The drawing interface a document is painted through: blitz-paint records
 # shapes into it and a backend rasterizes them. Only the interface is used, since
 # no backend of its own fits a frame source.
-anyrender = { version = "0.14.0", default-features = false }
+anyrender = { version = "0.15.1", default-features = false }
 # The snapshot mailbox's slot: a producer swaps the newest snapshot in without
 # taking a lock a reader holds.
 arc-swap = { version = "1.9.2", default-features = false }
